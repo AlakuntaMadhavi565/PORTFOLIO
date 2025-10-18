@@ -1,0 +1,226 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #1e1e2f;
+  color: #fff;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header .container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+}
+
+header nav ul li {
+  margin-left: 15px;
+}
+
+header nav ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+header nav ul li a:hover {
+  color: #ff9800;
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1470&q=80') no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  
+}
+
+.hero h1 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.hero .btn {
+  background: #ff9800;
+  color: #fff;
+  padding: 8px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Features Section */
+.features {
+  padding: 50px 0;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+.features h2 {
+  margin-bottom: 30px;
+}
+
+.feature-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 15px;
+}
+
+.feature-card {
+  background: #fff;
+  padding: 30px;
+  width: 30%;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: left;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.feature-card h3 {
+  margin-bottom: 30px;
+}
+
+.feature-card p {
+  display: none;
+}
+
+.feature-card.active {
+  background: #ff9800;
+  color: #fff;
+}
+
+.feature-card.active p {
+  display: block;
+  margin-top: 20px;
+}
+
+/* About Section */
+.about-heading {
+  text-align: center;   /* Center the heading */
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: #333;
+}
+
+.about-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.about-card {
+  background: #f4f4f4;
+  padding: 20px;
+  width: 28%;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: left;
+}
+
+.about-card h3 {
+  margin-bottom: 20px;
+}
+
+.about-card p {
+  margin-top: 20px;
+    text-align: center;
+}
+
+/* Highlight the selected card */
+#about1:checked + label[for="about1"],
+#about2:checked + label[for="about2"],
+#about3:checked + label[for="about3"] {
+  background: #ff9800;
+  color: #fff;
+}
+
+/* Responsive: Stack on small screens */
+@media (max-width: 768px) {
+  .about-card {
+    width: 90%;
+  }
+}
+.about-container p {
+  text-align: center;     /* Center the text */
+  font-size: 1.2rem;      /* Increase font size */
+  max-width: 800px;       /* Keep it neat */
+  margin: 0 auto 20px;    /* Center with auto left/right & add spacing below */
+  color: #555;            /* Slightly softer color */
+  line-height: 1.6;       /* Improve readability */
+}
+
+
+
+
+/* Contact Section */
+.contact {
+  padding: 50px 0;
+  background: #f4f4f4;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+  background: #1e1e2f;
+  color: #fff;
+  padding: 30px 0;
+  text-align: center;
+}
+
+footer a {
+  color: #ff9800;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .feature-card, .about-card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 600px) {
+  .feature-card, .about-card {
+    width: 90%;
+  }
+}
+

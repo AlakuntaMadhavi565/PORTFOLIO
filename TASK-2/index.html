@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="logo">MyLandingPage</div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Welcome to My Landing Page</h1>
+      <p>Create amazing websites easily with HTML & CSS</p>
+      <a href="#features" class="btn">Learn More</a>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features">
+    <div class="container">
+      <h2>Our Features</h2>
+      <div class="feature-boxes">
+        <div class="feature-card" onclick="showInfo(this)">
+          <h3>Responsive Design</h3>
+          <p class="feature-info">Learn to make websites look good on all devices by using CSS Flexbox, Grid, and media queries.</p>
+        </div>
+        <div class="feature-card" onclick="showInfo(this)">
+          <h3>Easy to Customize</h3>
+          <p class="feature-info">Modify colors, fonts, layout, and images with simple CSS changes and class management.</p>
+        </div>
+        <div class="feature-card" onclick="showInfo(this)">
+          <h3>Fast & Lightweight</h3>
+          <p class="feature-info">Optimize your code to reduce loading time, improve performance, and use minimal resources.</p>
+        </div>
+        <div class="feature-card" onclick="showInfo(this)">
+          <h3>SEO Friendly</h3>
+          <p class="feature-info">Learn to structure HTML properly, use meta tags, and create accessible and search-friendly content.</p>
+        </div>
+        <div class="feature-card" onclick="showInfo(this)">
+          <h3>Cross-Browser Support</h3>
+          <p class="feature-info">Ensure your website works on Chrome, Firefox, Safari, and Edge with standard HTML/CSS practices.</p>
+        </div>
+        <div class="feature-card" onclick="showInfo(this)">
+          <h3>Modern UI Design</h3>
+          <p class="feature-info">Use modern layouts, colors, and design principles to make attractive user interfaces.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+<!-- About Section -->
+<section id="about" class="about">
+  <div class="container about-container">
+    <h2 class="about-heading">About Us</h2>
+    <p>We help beginners learn web development by building real projects. Our focus is on creativity, clean design, and practical skills.</p>
+
+    <div class="about-cards">
+      <!-- Card 1 -->
+      <input type="radio" name="about" id="about1" hidden>
+      <label class="about-card" for="about1">
+        <h3>Hands-On Learning</h3>
+        <p>Build projects from scratch and learn HTML, CSS, and basic JavaScript practically.</p>
+      </label>
+
+      <!-- Card 2 -->
+      <input type="radio" name="about" id="about2" hidden>
+      <label class="about-card" for="about2">
+        <h3>Creative Approach</h3>
+        <p>We encourage designing visually appealing pages that stand out and are user-friendly.</p>
+      </label>
+
+      <!-- Card 3 -->
+      <input type="radio" name="about" id="about3" hidden>
+      <label class="about-card" for="about3">
+        <h3>Step-by-Step Guidance</h3>
+        <p>Clear instructions and examples help you understand every part of web development.</p>
+      </label>
+    </div>
+  </div>
+</section>
+
+
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>Email: info@mylandingpage.com</p>
+      <p>Phone: +91 9876543210</p>
+      <p>Address: Hyderabad, India</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 MyLandingPage. All Rights Reserved.</p>
+      <p>Follow us on:
+        <a href="#">Facebook</a> |
+        <a href="#">Twitter</a> |
+        <a href="#">Instagram</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- JS for Feature Highlight -->
+  <script>
+    function showInfo(card) {
+      // remove active from all
+      document.querySelectorAll('.feature-card').forEach(c => {
+        c.classList.remove('active');
+      });
+      // add active to clicked card
+      card.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
+
